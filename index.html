@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PVCar | Premium Automotive Workshop</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header id="navbar">
+        <nav class="container">
+            <div class="logo">PV<span>CAR</span></div>
+            <!-- O menu agora está alinhado à direita -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#about">ABOUT US</a></li>
+                <li><a href="#services">SERVICES</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+                <li><a href="#booking" class="btn-main btn-nav">BOOK NOW</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="hero-text reveal">
+                <span class="badge">PREMIUM WORKSHOP</span>
+                <h1>THE ULTIMATE <br> <span class="highlight">CAR CARE EXPERIENCE</span></h1>
+                <p>Expert maintenance for high-performance vehicles. Precision, technology, and passion in every detail.</p>
+                <div class="hero-btns">
+                    <a href="#services" class="btn-outline">OUR SERVICES</a>
+                </div>
+            </div>
+
+            <!-- Formulário Redesenhado -->
+            <div id="booking" class="booking-card reveal">
+                <div class="card-header">
+                    <h3>ONLINE BOOKING</h3>
+                    <p>Schedule your service in seconds</p>
+                </div>
+                <form id="booking-form">
+                    <div class="input-group">
+                        <label><i class="fas fa-user"></i> Full Name</label>
+                        <input type="text" placeholder="Enter your name" required>
+                    </div>
+                    <div class="input-group">
+                        <label><i class="fas fa-car"></i> Car Model</label>
+                        <input type="text" placeholder="Ex: Porsche 911" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label><i class="fas fa-wrench"></i> Service</label>
+                            <select required>
+                                <option value="">Select Service</option>
+                                <option>General Maintenance</option>
+                                <option>Engine Diagnostic</option>
+                                <option>Brake Specialist</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label><i class="fas fa-calendar-alt"></i> Date</label>
+                            <input type="date" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-main btn-full">CONFIRM APPOINTMENT</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container about-wrapper">
+            <div class="about-img-box reveal">
+                <!-- Imagem Corrigida e Estável -->
+                <img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&q=80&w=1000" alt="Specialist Technician">
+                <div class="exp-badge">
+                    <strong>15+</strong>
+                    <span>YEARS OF SKILL</span>
+                </div>
+            </div>
+            <div class="about-text reveal">
+                <span class="sub-title">SINCE 2010</span>
+                <h2>DRIVEN BY PERFORMANCE, <br>DEFINED BY QUALITY</h2>
+                <p>We combine advanced diagnostics with master craftsmanship. Our facility is designed to meet the highest standards of automotive engineering.</p>
+                <div class="feature-grid">
+                    <div class="feat">
+                        <i class="fas fa-microchip"></i>
+                        <div><h4>HI-TECH TOOLS</h4><p>OEM-grade digital scanning.</p></div>
+                    </div>
+                    <div class="feat">
+                        <i class="fas fa-award"></i>
+                        <div><h4>MASTER TEAM</h4><p>Certified performance experts.</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>ELITE SERVICES</h2>
+                <p class="contact-sub">Experience the future of automotive maintenance today.</p>
+                <div class="divider"></div>
+            </div>
+            <div class="services-grid">
+                <div class="s-card reveal"><i class="fas fa-oil-can"></i><h3>Oil & Fluids</h3><p>Full synthetic premium service.</p><a href="#booking">DETAILS &rarr;</a></div>
+                <div class="s-card reveal"><i class="fas fa-ring"></i><h3>Brake Systems</h3><p>Performance pad & rotor experts.</p><a href="#booking">DETAILS &rarr;</a></div>
+                <div class="s-card reveal"><i class="fas fa-laptop-diagnostic"></i><h3>Diagnostics</h3><p>Deep system analysis & tuning.</p><a href="#booking">DETAILS &rarr;</a></div>
+                <div class="s-card reveal"><i class="fas fa-car-side"></i><h3>Alignment</h3><p>Precision 3D laser alignment.</p><a href="#booking">DETAILS &rarr;</a></div>
+                <div class="s-card reveal"><i class="fas fa-car-battery"></i><h3>Electrical</h3><p>Complex wiring & battery tech.</p><a href="#booking">DETAILS &rarr;</a></div>
+                <div class="s-card reveal"><i class="fas fa-wrench"></i><h3>Performance</h3><p>Suspension & engine upgrades.</p><a href="#booking">DETAILS &rarr;</a></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container contact-wrapper">
+            <div class="contact-info reveal">
+                <h2>VISIT OUR SHOP</h2>
+            
+                <p class="contact-sub">Experience the future of automotive maintenance today.</p>
+                <br>
+                <div class="info-list">
+                    <div class="info-item">
+                        <div class="icon-circle"><i class="fas fa-location-dot"></i></div>
+                        <div>
+                            <h4>ADDRESS</h4>
+                            <p>123 Performance Dr, Tech City</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="icon-circle"><i class="fas fa-phone-volume"></i></div>
+                        <div>
+                            <h4>HOTLINE</h4>
+                            <p>+1 (555) 000-8888</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="icon-circle"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>EMAIL US</h4>
+                            <p>expert@pvcar-workshop.com</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="#" class="btn-main contact-btn">GET DIRECTIONS</a>
+            </div>
+            <div class="map-box reveal">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.215707164965!2d-73.9850966!3d40.7484405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 PVCar Workshop | Engineered for Excellence.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
